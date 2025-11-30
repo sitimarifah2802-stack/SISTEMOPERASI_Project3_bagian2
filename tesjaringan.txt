@@ -1,0 +1,65 @@
+
+Active Connections
+
+  Proto  Local Address          Foreign Address        State
+  TCP    0.0.0.0:135            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:445            0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:5040           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:7680           0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49664          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49665          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49666          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49667          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49668          0.0.0.0:0              LISTENING
+  TCP    0.0.0.0:49670          0.0.0.0:0              LISTENING
+  TCP    10.0.2.15:139          0.0.0.0:0              LISTENING
+  TCP    10.0.2.15:49841        172.172.255.218:443    ESTABLISHED
+  TCP    10.0.2.15:50097        13.107.246.73:443      CLOSE_WAIT
+  TCP    10.0.2.15:50099        3.175.207.99:443       CLOSE_WAIT
+  TCP    10.0.2.15:50116        13.107.246.59:443      CLOSE_WAIT
+  TCP    10.0.2.15:50125        13.107.213.59:443      CLOSE_WAIT
+  TCP    10.0.2.15:50213        8.8.8.8:443            CLOSE_WAIT
+  TCP    10.0.2.15:50214        8.8.8.8:443            CLOSE_WAIT
+  TCP    10.0.2.15:50215        8.8.8.8:443            CLOSE_WAIT
+  TCP    10.0.2.15:50216        8.8.8.8:443            CLOSE_WAIT
+  TCP    10.0.2.15:50219        13.107.246.59:443      CLOSE_WAIT
+  TCP    10.0.2.15:50224        3.175.207.56:443       ESTABLISHED
+  TCP    10.0.2.15:50226        13.107.246.59:443      CLOSE_WAIT
+  TCP    10.0.2.15:50227        3.175.207.56:443       ESTABLISHED
+  TCP    10.0.2.15:50232        202.138.181.178:443    CLOSE_WAIT
+  TCP    10.0.2.15:50233        202.138.181.178:443    ESTABLISHED
+  TCP    10.0.2.15:50234        13.107.253.254:443     ESTABLISHED
+  TCP    10.0.2.15:50235        204.79.197.222:443     ESTABLISHED
+  TCP    10.0.2.15:50236        13.107.42.254:443      ESTABLISHED
+  TCP    10.0.2.15:50237        202.138.181.123:443    ESTABLISHED
+  TCP    [::]:135               [::]:0                 LISTENING
+  TCP    [::]:445               [::]:0                 LISTENING
+  TCP    [::]:7680              [::]:0                 LISTENING
+  TCP    [::]:49664             [::]:0                 LISTENING
+  TCP    [::]:49665             [::]:0                 LISTENING
+  TCP    [::]:49666             [::]:0                 LISTENING
+  TCP    [::]:49667             [::]:0                 LISTENING
+  TCP    [::]:49668             [::]:0                 LISTENING
+  TCP    [::]:49670             [::]:0                 LISTENING
+  TCP    [::1]:42050            [::]:0                 LISTENING
+  UDP    0.0.0.0:5050           *:*                    
+  UDP    0.0.0.0:5353           *:*                    
+  UDP    0.0.0.0:5355           *:*                    
+  UDP    0.0.0.0:49530          *:*                    
+  UDP    0.0.0.0:50005          *:*                    
+  UDP    0.0.0.0:50994          *:*                    
+  UDP    0.0.0.0:60326          *:*                    
+  UDP    0.0.0.0:62529          *:*                    
+  UDP    10.0.2.15:137          *:*                    
+  UDP    10.0.2.15:138          *:*                    
+  UDP    10.0.2.15:1900         *:*                    
+  UDP    10.0.2.15:63389        *:*                    
+  UDP    127.0.0.1:1900         *:*                    
+  UDP    127.0.0.1:60212        *:*                    
+  UDP    127.0.0.1:63390        *:*                    
+  UDP    [::]:5353              *:*                    
+  UDP    [::]:5355              *:*                    
+  UDP    [::1]:1900             *:*                    
+  UDP    [::1]:63388            *:*                    
+  UDP    [fe80::1073:9eab:9167:533b%14]:1900  *:*                    
+  UDP    [fe80::1073:9eab:9167:533b%14]:63387  *:*                    
